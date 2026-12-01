@@ -10,7 +10,7 @@ impl Args {
 		let mut paths = Vec::with_capacity(self.path_strings.len());
 		
 		#[cfg(not(target_os = "macos"))]
-		self.convert_to_paths(path_strings, &mut paths)?;
+		self.convert_to_paths(&mut paths)?;
 		
 		#[cfg(target_os = "macos")]
 		{
